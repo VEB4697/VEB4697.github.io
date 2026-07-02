@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Vaibhav Bhusare — AI &amp; Robotics Engineer</title>
+<meta name="description" content="Vaibhav Eknath Bhusare — AI &amp; Robotics Engineer and Embedded Systems Developer. Diploma in AI &amp; ML. Builder of autonomous ROVs, hexapods, agrobots and drones."/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313111d'/%3E%3Cpath d='M6 16h6l3-8 3 16 3-8h5' stroke='%238b5cf6' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0910;
+    --surface:#13111d;
+    --surface-2:#1b1830;
+    --border:#2a2440;
+    --border-soft:#211d33;
+    --text:#eae6f5;
+    --text-muted:#9c94b8;
+    --text-dim:#6b6485;
+    --violet:#8b5cf6;
+    --violet-glow:#a78bfa;
+    --cyan:#22d3ee;
+    --copper:#f0b429;
+    --status:#34d399;
+    --font-display:'Space Grotesk', sans-serif;
+    --font-body:'Inter', sans-serif;
+    --font-mono:'JetBrains Mono', monospace;
+    --maxw:1120px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--font-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(139,92,246,0.16), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 100% 10%, rgba(34,211,238,0.08), transparent 55%);
+    overflow-x:hidden;
+  }
+
+  a{color:inherit;text-decoration:none;}
+
+  img{max-width:100%;display:block;}
+
+  ::selection{background:var(--violet);color:#fff;}
+
+  :focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:2px;}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--violet-glow);
+    display:flex;align-items:center;gap:10px;
+    margin-bottom:18px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:7px;height:7px;
+    background:var(--violet);
+    box-shadow:0 0 8px 2px rgba(139,92,246,0.7);
+    display:inline-block;
+  }
+
+  h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-0.01em;}
+
+  section{padding:100px 0;border-bottom:1px solid var(--border-soft);}
+  section:last-of-type{border-bottom:none;}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(10,9,16,0.78);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--border-soft);
+  }
+  .nav-inner{
+    max-width:var(--maxw);margin:0 auto;padding:0 28px;
+    height:64px;display:flex;align-items:center;justify-content:space-between;
+  }
+  .logo{
+    font-family:var(--font-mono);font-weight:600;font-size:16px;
+    color:var(--text);letter-spacing:0.02em;
+    display:flex;align-items:center;gap:8px;
+  }
+  .logo .dot{width:7px;height:7px;background:var(--status);border-radius:50%;box-shadow:0 0 8px 2px rgba(52,211,153,0.7);}
+  .nav-links{display:flex;gap:34px;font-family:var(--font-mono);font-size:13px;color:var(--text-muted);}
+  .nav-links a{transition:color .2s;}
+  .nav-links a:hover{color:var(--cyan);}
+  .nav-cta{
+    font-family:var(--font-mono);font-size:13px;
+    border:1px solid var(--violet);color:var(--violet-glow);
+    padding:8px 16px;transition:.2s;
+  }
+  .nav-cta:hover{background:var(--violet);color:#fff;}
+  .nav-toggle{display:none;background:none;border:none;color:var(--text);font-size:22px;cursor:pointer;}
+
+  @media (max-width:760px){
+    .nav-links{
+      position:absolute;top:64px;left:0;right:0;
+      background:var(--surface);border-bottom:1px solid var(--border);
+      flex-direction:column;gap:0;
+      max-height:0;overflow:hidden;transition:max-height .25s ease;
+    }
+    .nav-links.open{max-height:320px;}
+    .nav-links a{padding:16px 28px;border-top:1px solid var(--border-soft);}
+    .nav-cta{display:none;}
+    .nav-toggle{display:block;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:120px 0 100px;
+    display:grid;grid-template-columns:1.1fr 0.9fr;gap:40px;align-items:center;
+  }
+  .hero h1{font-size:clamp(36px,5.4vw,58px);line-height:1.08;margin-bottom:22px;}
+  .hero h1 .accent{
+    background:linear-gradient(100deg,var(--violet-glow),var(--cyan));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{color:var(--text-muted);font-size:18px;max-width:520px;margin-bottom:34px;}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn{
+    font-family:var(--font-mono);font-size:13.5px;letter-spacing:0.02em;
+    padding:13px 22px;border:1px solid transparent;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:8px;
+  }
+  .btn-primary{background:var(--violet);color:#fff;}
+  .btn-primary:hover{background:#7c4de8;box-shadow:0 0 24px rgba(139,92,246,0.45);}
+  .btn-ghost{border-color:var(--border);color:var(--text);}
+  .btn-ghost:hover{border-color:var(--cyan);color:var(--cyan);}
+
+  .hero-graphic{position:relative;height:340px;}
+  .hero-graphic svg{width:100%;height:100%;}
+  .trace-path{fill:none;stroke:var(--border);stroke-width:1.4;}
+  .trace-node{fill:var(--surface-2);stroke:var(--violet);stroke-width:1.4;}
+  .trace-node.live{stroke:var(--cyan);}
+  .pulse{
+    width:9px;height:9px;border-radius:50%;
+    background:var(--cyan);
+    box-shadow:0 0 12px 4px rgba(34,211,238,0.85);
+    offset-path:path('M10,270 L10,180 L90,180 L90,60 L230,60 L230,140 L340,140 L340,20 L430,20');
+    animation:travel 7s linear infinite;
+  }
+  @keyframes travel{
+    0%{offset-distance:0%;opacity:0;}
+    5%{opacity:1;}
+    95%{opacity:1;}
+    100%{offset-distance:100%;opacity:0;}
+  }
+  .hero-label{
+    position:absolute;font-family:var(--font-mono);font-size:11px;color:var(--text-dim);
+  }
+
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;padding-top:70px;}
+    .hero-graphic{height:220px;order:-1;}
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:56px;}
+  .about-grid p{color:var(--text-muted);margin-bottom:16px;font-size:16px;}
+  .about-grid strong{color:var(--text);font-weight:600;}
+
+  .console{
+    background:var(--surface);border:1px solid var(--border);
+    font-family:var(--font-mono);font-size:13px;
+    border-radius:8px;overflow:hidden;
+  }
+  .console-bar{
+    background:var(--surface-2);padding:9px 14px;
+    display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--border);
+  }
+  .console-bar span{width:9px;height:9px;border-radius:50%;background:var(--border);}
+  .console-bar .title{margin-left:8px;color:var(--text-dim);font-size:11.5px;}
+  .console-body{padding:18px;color:var(--status);min-height:150px;white-space:pre-wrap;line-height:1.7;}
+  .console-body .muted{color:var(--text-dim);}
+  .console-body .highlight{color:var(--cyan);}
+  .cursor{display:inline-block;width:7px;height:14px;background:var(--status);vertical-align:middle;animation:blink 1s step-end infinite;}
+  @keyframes blink{50%{opacity:0;}}
+
+  @media (max-width:900px){.about-grid{grid-template-columns:1fr;}}
+
+  /* ---------- STACK ---------- */
+  .stack-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+  .stack-card{
+    background:var(--surface);border:1px solid var(--border);
+    padding:22px 20px;transition:.2s;
+  }
+  .stack-card:hover{border-color:var(--violet);transform:translateY(-3px);}
+  .stack-card h3{font-family:var(--font-mono);font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-dim);margin-bottom:14px;font-weight:500;}
+  .stack-card ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+  .stack-card li{font-size:14.5px;color:var(--text);display:flex;align-items:center;gap:9px;}
+  .stack-card li::before{content:"";width:5px;height:5px;background:var(--violet);flex-shrink:0;}
+
+  @media (max-width:900px){.stack-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){.stack-grid{grid-template-columns:1fr;}}
+
+  /* ---------- PROJECTS ---------- */
+  .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .project-card{
+    background:var(--surface);border:1px solid var(--border);
+    padding:26px;display:flex;flex-direction:column;gap:14px;
+    transition:.25s;position:relative;
+  }
+  .project-card:hover{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan), 0 12px 30px -14px rgba(34,211,238,0.35);}
+  .project-tag{font-family:var(--font-mono);font-size:11.5px;color:var(--copper);letter-spacing:0.06em;}
+  .project-card h3{font-size:20px;}
+  .project-card p.desc{color:var(--text-muted);font-size:14.5px;}
+  .spec-table{font-family:var(--font-mono);font-size:12.5px;color:var(--text-muted);display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--border-soft);padding-top:14px;}
+  .spec-table div{display:flex;justify-content:space-between;gap:10px;}
+  .spec-table span.k{color:var(--text-dim);}
+  .spec-table span.v{color:var(--text);text-align:right;}
+  .project-link{
+    font-family:var(--font-mono);font-size:12.5px;color:var(--violet-glow);
+    display:inline-flex;align-items:center;gap:6px;margin-top:auto;
+  }
+  .project-link:hover{color:var(--cyan);}
+
+  @media (max-width:900px){.project-grid{grid-template-columns:1fr;}}
+
+  /* ---------- EXPERIENCE ---------- */
+  .timeline-item{
+    display:grid;grid-template-columns:170px 1fr;gap:32px;position:relative;padding-left:8px;
+  }
+  .timeline-item::before{
+    content:"";position:absolute;left:186px;top:6px;width:9px;height:9px;
+    background:var(--bg);border:2px solid var(--violet);border-radius:50%;
+  }
+  .timeline-item::after{
+    content:"";position:absolute;left:190px;top:16px;bottom:-40px;width:1px;background:var(--border);
+  }
+  .timeline-date{font-family:var(--font-mono);font-size:13px;color:var(--text-dim);padding-top:2px;}
+  .timeline-content h3{font-size:19px;margin-bottom:4px;}
+  .timeline-content .role-sub{color:var(--violet-glow);font-family:var(--font-mono);font-size:13px;margin-bottom:14px;display:block;}
+  .timeline-content p{color:var(--text-muted);margin-bottom:14px;font-size:15px;}
+  .timeline-content ul{color:var(--text-muted);font-size:14.5px;padding-left:18px;margin-bottom:16px;display:flex;flex-direction:column;gap:6px;}
+  .tag-row{display:flex;gap:9px;flex-wrap:wrap;}
+  .tag{
+    font-family:var(--font-mono);font-size:11.5px;color:var(--text-muted);
+    border:1px solid var(--border);padding:5px 10px;
+  }
+
+  @media (max-width:640px){
+    .timeline-item{grid-template-columns:1fr;}
+    .timeline-item::before,.timeline-item::after{display:none;}
+  }
+
+  /* ---------- ACHIEVEMENTS ---------- */
+  .stat-row{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    border:1px solid var(--border);
+  }
+  .stat{padding:30px 20px;border-right:1px solid var(--border);text-align:center;}
+  .stat:last-child{border-right:none;}
+  .stat .num{font-family:var(--font-mono);font-size:34px;color:var(--cyan);font-weight:600;}
+  .stat .label{font-size:12.5px;color:var(--text-muted);margin-top:8px;letter-spacing:0.02em;}
+
+  @media (max-width:760px){
+    .stat-row{grid-template-columns:1fr 1fr;}
+    .stat:nth-child(2){border-right:none;}
+    .stat{border-bottom:1px solid var(--border);}
+  }
+
+  /* ---------- CONTACT ---------- */
+  .contact{text-align:center;}
+  .contact h2{font-size:clamp(30px,5vw,44px);margin-bottom:18px;}
+  .contact p{color:var(--text-muted);max-width:480px;margin:0 auto 34px;font-size:16px;}
+  .contact-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+  footer{padding:36px 0;text-align:center;font-family:var(--font-mono);font-size:12px;color:var(--text-dim);}
+  footer .trace-mini{width:60px;height:1px;background:var(--border);margin:0 auto 18px;position:relative;}
+  footer .trace-mini::after{content:"";position:absolute;right:0;top:-2px;width:5px;height:5px;background:var(--violet);}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .pulse{animation:none;display:none;}
+    .cursor{animation:none;}
+    .reveal{opacity:1;transform:none;transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo"><span class="dot"></span>VB // NASHIK</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap" style="border-bottom:1px solid var(--border-soft);padding-bottom:100px;">
+    <div>
+      <div class="eyebrow">Diploma in AI &amp; ML · MSBTE 92%</div>
+      <h1>Building machines that <span class="accent">sense, move &amp; decide</span> on their own.</h1>
+      <p class="lead">I'm Vaibhav Bhusare — an AI &amp; Robotics Engineer and Embedded Systems Developer from Nashik, India. I design and build autonomous hardware: ROVs, hexapods, agricultural robots and drones, from PCB to perception.</p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">View projects →</a>
+        <a href="resume.pdf" class="btn btn-ghost" download>Download résumé</a>
+      </div>
+    </div>
+    <div class="hero-graphic" aria-hidden="true">
+      <svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg">
+        <path class="trace-path" d="M10,270 L10,180 L90,180 L90,60 L230,60 L230,140 L340,140 L340,20 L430,20"/>
+        <circle class="trace-node" cx="10" cy="270" r="5"/>
+        <circle class="trace-node" cx="90" cy="180" r="5"/>
+        <circle class="trace-node live" cx="230" cy="60" r="5"/>
+        <circle class="trace-node" cx="340" cy="140" r="5"/>
+        <circle class="trace-node live" cx="430" cy="20" r="5"/>
+        <rect x="185" y="35" width="90" height="50" rx="4" fill="var(--surface)" stroke="var(--border)"/>
+        <text x="230" y="65" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#9c94b8">ARDUINO</text>
+      </svg>
+      <div class="pulse"></div>
+      <div class="hero-label" style="top:64%;left:2%;">ROV</div>
+      <div class="hero-label" style="top:4%;right:6%;">DRONE</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="wrap reveal">
+    <div class="about-grid">
+      <div>
+        <div class="eyebrow">About</div>
+        <h2 style="font-size:30px;margin-bottom:22px;">Hardware first. AI where it earns its place.</h2>
+        <p>I'm currently in my third year of a <strong>Diploma in Artificial Intelligence &amp; Machine Learning</strong> at K.K. Wagh Polytechnic (MSBTE), holding a <strong>92% academic score</strong>. My work sits at the intersection of mechanical design, embedded electronics and applied AI.</p>
+        <p>I take projects through the full build cycle — modelling in <strong>Fusion 360</strong> and <strong>OnShape</strong>, validating in <strong>Ansys</strong>, laying out PCBs, writing firmware for microcontrollers, and integrating computer vision or sensor-fusion models, often running on <strong>ROS 2</strong>.</p>
+        <p>I've independently designed and built <strong>5+ robotics and AI projects</strong> and completed a <strong>3-month engineering internship</strong> at Proworld Technology Pvt. Ltd., working across AI/ML tooling, embedded systems and product development workflows.</p>
+      </div>
+      <div>
+        <div class="console">
+          <div class="console-bar">
+            <span></span><span></span><span></span>
+            <span class="title">serial_monitor — 115200 baud</span>
+          </div>
+          <div class="console-body" id="consoleBody"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack" class="wrap reveal">
+    <div class="eyebrow">Tech Stack</div>
+    <h2 style="font-size:30px;margin-bottom:36px;">What I build with</h2>
+    <div class="stack-grid">
+      <div class="stack-card">
+        <h3>Languages</h3>
+        <ul><li>Python</li><li>Java</li><li>C</li><li>C#</li></ul>
+      </div>
+      <div class="stack-card">
+        <h3>Embedded &amp; Robotics</h3>
+        <ul><li>Microcontrollers</li><li>ROS 2</li><li>PCB Design</li><li>Sensor Integration</li></ul>
+      </div>
+      <div class="stack-card">
+        <h3>CAD &amp; Simulation</h3>
+        <ul><li>Fusion 360</li><li>OnShape</li><li>Ansys</li><li>3D Printing</li></ul>
+      </div>
+      <div class="stack-card">
+        <h3>Practice</h3>
+        <ul><li>Design Thinking</li><li>Rapid Prototyping</li><li>Git / GitHub</li><li>Cross-functional Teams</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="wrap reveal">
+    <div class="eyebrow">Selected Work</div>
+    <h2 style="font-size:30px;margin-bottom:36px;">Five builds, one habit: ship working hardware.</h2>
+    <div class="project-grid">
+
+      <div class="project-card">
+        <span class="project-tag">// AQUA-01</span>
+        <h3>AI-Based Underwater ROV</h3>
+        <p class="desc">Autonomous underwater robot with AI vision for real-time object detection, obstacle avoidance and environmental mapping in aquatic conditions.</p>
+        <div class="spec-table">
+          <div><span class="k">Stack</span><span class="v">Python, Computer Vision</span></div>
+          <div><span class="k">Platform</span><span class="v">Sealed underwater hardware</span></div>
+          <div><span class="k">Status</span><span class="v" style="color:var(--status)">Complete</span></div>
+        </div>
+        <a href="https://github.com/VEB4697/underwater-rov" class="project-link" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="project-card">
+        <span class="project-tag">// AGRO-02</span>
+        <h3>AI AgroBot Lawn Mower</h3>
+        <p class="desc">Autonomous agricultural robot using path planning, sensor fusion and ML-based terrain recognition for adaptive mowing.</p>
+        <div class="spec-table">
+          <div><span class="k">Stack</span><span class="v">Python, Path Planning</span></div>
+          <div><span class="k">Platform</span><span class="v">Field-ready prototype</span></div>
+          <div><span class="k">Status</span><span class="v" style="color:var(--status)">Complete</span></div>
+        </div>
+        <a href="https://github.com/VEB4697/ai-agrobot" class="project-link" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="project-card">
+        <span class="project-tag">// HEXA-03</span>
+        <h3>Earth Mineral Tester Hexapod</h3>
+        <p class="desc">Six-legged robot with mineral-sensing hardware and AI analysis to classify earth minerals in the field, running locomotion on ROS 2.</p>
+        <div class="spec-table">
+          <div><span class="k">Stack</span><span class="v">ROS 2, Python</span></div>
+          <div><span class="k">Platform</span><span class="v">Six-legged locomotion</span></div>
+          <div><span class="k">Status</span><span class="v" style="color:var(--status)">Complete</span></div>
+        </div>
+        <a href="https://github.com/VEB4697/hexapod-mineral-tester" class="project-link" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="project-card">
+        <span class="project-tag">// HOME-04</span>
+        <h3>Home Automation Bot</h3>
+        <p class="desc">Smart home system using microcontrollers and AI voice/command recognition to control appliances, lighting and security remotely.</p>
+        <div class="spec-table">
+          <div><span class="k">Stack</span><span class="v">Microcontrollers, Voice AI</span></div>
+          <div><span class="k">Platform</span><span class="v">Local network control</span></div>
+          <div><span class="k">Status</span><span class="v" style="color:var(--status)">Complete</span></div>
+        </div>
+        <a href="https://github.com/VEB4697/home-automation-bot" class="project-link" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="project-card" style="grid-column:1 / -1;">
+        <span class="project-tag">// GLDR-05</span>
+        <h3>RC Glider Delivery Drop Drone</h3>
+        <p class="desc">Fixed-wing RC glider with a programmable payload drop mechanism, GPS waypoint navigation and remote telemetry.</p>
+        <div class="spec-table">
+          <div><span class="k">Stack</span><span class="v">Flight Controller, GPS, Telemetry</span></div>
+          <div><span class="k">Platform</span><span class="v">Fixed-wing airframe</span></div>
+          <div><span class="k">Status</span><span class="v" style="color:var(--status)">Complete</span></div>
+        </div>
+        <a href="https://github.com/VEB4697/rc-glider-drop-drone" class="project-link" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="wrap reveal">
+    <div class="eyebrow">Experience</div>
+    <h2 style="font-size:30px;margin-bottom:36px;">On the job</h2>
+    <div class="timeline-item">
+      <div class="timeline-date">2025<br/>3 Months</div>
+      <div class="timeline-content">
+        <h3>Engineering Intern</h3>
+        <span class="role-sub">Proworld Technology Pvt. Ltd.</span>
+        <p>Worked on real-world technology projects in a professional engineering environment, applying academic knowledge of Python, microcontrollers and AI model training to practical use cases.</p>
+        <ul>
+          <li>Gained hands-on experience in AI/ML tools, embedded systems and product development workflows.</li>
+          <li>Collaborated with cross-functional teams to design, prototype and test engineering solutions.</li>
+          <li>Contributed to R&amp;D activities, strengthening understanding of industry best practices.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">Embedded Systems</span><span class="tag">AI/ML Tools</span><span class="tag">Prototyping</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="wrap reveal">
+    <div class="eyebrow">By the Numbers</div>
+    <h2 style="font-size:30px;margin-bottom:36px;">Track record</h2>
+    <div class="stat-row">
+      <div class="stat"><div class="num">92%</div><div class="label">MSBTE Diploma Score</div></div>
+      <div class="stat"><div class="num">88%</div><div class="label">SSC Score, 2023</div></div>
+      <div class="stat"><div class="num">5+</div><div class="label">Robotics &amp; AI Projects Built</div></div>
+      <div class="stat"><div class="num">3mo</div><div class="label">Engineering Internship</div></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="wrap contact reveal">
+    <div class="eyebrow" style="justify-content:center;">Contact</div>
+    <h2>Let's build something that moves.</h2>
+    <p>Open to robotics &amp; embedded systems internships, AI/ML collaborations, and hardware-software integration roles.</p>
+    <div class="contact-links">
+      <a href="mailto:bhusarevaibhav91@gmail.com" class="btn btn-primary">Email me</a>
+      <a href="https://www.linkedin.com/in/vaibhav-bhusare-871072389" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/VEB4697" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="trace-mini"></div>
+  <div>Nashik, Maharashtra, India · <span id="year"></span> © Vaibhav Eknath Bhusare</div>
+</footer>
+
+<script>
+  // mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open);
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // scroll reveal
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReduced && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+
+  // console typewriter
+  const lines = [
+    { text: '> initializing build log...', cls: 'muted' },
+    { text: '> project: bottom_lighting_system.ino', cls: 'highlight' },
+    { text: '> platform: Arduino Nano + WS2812B + FastLED', cls: '' },
+    { text: '> channels: D6 (front) · D7 (rear) · D8 (center)', cls: '' },
+    { text: '> mode: non-blocking, per-pair lighting behaviour', cls: '' },
+    { text: '> status: IN PROGRESS', cls: 'highlight' },
+  ];
+  const body = document.getElementById('consoleBody');
+  if (prefersReduced) {
+    body.textContent = lines.map(l => l.text).join('\n');
+  } else {
+    let li = 0, ci = 0;
+    function typeLine() {
+      if (li >= lines.length) {
+        const cursor = document.createElement('span');
+        cursor.className = 'cursor';
+        body.appendChild(cursor);
+        return;
+      }
+      const line = lines[li];
+      if (ci === 0) {
+        const span = document.createElement('span');
+        span.className = line.cls;
+        span.dataset.idx = li;
+        body.appendChild(span);
+      }
+      const span = body.querySelector('span[data-idx="' + li + '"]');
+      if (ci < line.text.length) {
+        span.textContent += line.text[ci];
+        ci++;
+        setTimeout(typeLine, 16);
+      } else {
+        body.appendChild(document.createTextNode('\n'));
+        li++; ci = 0;
+        setTimeout(typeLine, 220);
+      }
+    }
+    typeLine();
+  }
+</script>
+
+</body>
+</html>
