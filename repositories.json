@@ -1,0 +1,170 @@
+[
+  {
+    "name": "aegis-disaster-intel",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/aegis-disaster-intel",
+    "language": "Python",
+    "stargazers_count": 0,
+    "updated_at": "2026-12-20T14:53:26Z"
+  },
+  {
+    "name": "Arduino-Based-Ultrasonic-Level-Transmitter-Calibration-Using-Iterative-Interpolation",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/Arduino-Based-Ultrasonic-Level-Transmitter-Calibration-Using-Iterative-Interpolation",
+    "language": "MATLAB",
+    "stargazers_count": 0,
+    "updated_at": "2026-10-22T12:54:51Z"
+  },
+  {
+    "name": "pixhawk-nrf24-telemetry",
+    "description": "Open-source MAVLink telemetry link for Pixhawk using nRF24L01+ and ESP32-C3",
+    "html_url": "https://github.com/VEB4697/pixhawk-nrf24-telemetry",
+    "language": "C++",
+    "stargazers_count": 1,
+    "updated_at": "2026-10-22T11:23:22Z"
+  },
+  {
+    "name": "Ultrasonic_Level_Transmitter_Calibration",
+    "description": "This is the easiest, cheapest, and most practical option among transmitter-calibration themes. It is visually clear, requires almost no special equipment, and directly matches the style of industrial transmitter calibration (map raw sensor reading → accurate physical value).",
+    "html_url": "https://github.com/VEB4697/Ultrasonic_Level_Transmitter_Calibration",
+    "language": "Python",
+    "stargazers_count": 0,
+    "updated_at": "2026-10-10T19:08:07Z"
+  },
+  {
+    "name": "underwater-rov-project",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/underwater-rov-project",
+    "language": "Shell",
+    "stargazers_count": 0,
+    "updated_at": "2026-07-09T19:08:52Z"
+  },
+  {
+    "name": "plant-watering-system",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/plant-watering-system",
+    "language": null,
+    "stargazers_count": 0,
+    "updated_at": "2026-07-03T08:29:17Z"
+  },
+  {
+    "name": "Arduino-Based-Mini-CNC-Plotter-400x400cm-Work-Area",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/Arduino-Based-Mini-CNC-Plotter-400x400cm-Work-Area",
+    "language": "G-code",
+    "stargazers_count": 0,
+    "updated_at": "2026-07-03T08:22:44Z"
+  },
+  {
+    "name": "VEB4697",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/VEB4697",
+    "language": null,
+    "stargazers_count": 0,
+    "updated_at": "2026-07-02T20:02:22Z"
+  },
+  {
+    "name": "smart-energy-monitor",
+    "description": "ESP8266 + PZEM-004T Energy Monitoring with Django Backend\"",
+    "html_url": "https://github.com/VEB4697/smart-energy-monitor",
+    "language": "Python",
+    "stargazers_count": 1,
+    "updated_at": "2026-06-24T15:49:30Z"
+  },
+  {
+    "name": "P-3-AI-Based-Underwater-Remotely-Operterd-Vehicle-ROV-for-Survillence-and-Inspection",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/P-3-AI-Based-Underwater-Remotely-Operterd-Vehicle-ROV-for-Survillence-and-Inspection",
+    "language": null,
+    "stargazers_count": 0,
+    "updated_at": "2026-06-23T15:31:08Z"
+  },
+  {
+    "name": "ESP8266-ESP32-SinricPro-VC02-Voice-Controller",
+    "description": "A comprehensive IoT home automation system combining SinricPro cloud control with offline VC02 voice control, featuring WiFi stability management and multi-control interfaces.",
+    "html_url": "https://github.com/VEB4697/ESP8266-ESP32-SinricPro-VC02-Voice-Controller",
+    "language": "C++",
+    "stargazers_count": 0,
+    "updated_at": "2026-06-23T15:31:07Z"
+  },
+  {
+    "name": "DIY-Fast-RC-Car-Project",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/DIY-Fast-RC-Car-Project",
+    "language": null,
+    "stargazers_count": 0,
+    "updated_at": "2026-06-16T15:44:56Z"
+  },
+  {
+    "name": "AirMouse-AI-Powered-Touchless-Virtual-Mouse-with-Hand-Gesture-Control",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/AirMouse-AI-Powered-Touchless-Virtual-Mouse-with-Hand-Gesture-Control",
+    "language": "Python",
+    "stargazers_count": 0,
+    "updated_at": "2026-03-04T08:23:34Z"
+  },
+  {
+    "name": "VEB-HUB",
+    "description": "All MSBTE Content are Available",
+    "html_url": "https://github.com/VEB4697/VEB-HUB",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "updated_at": "2025-11-28T07:29:21Z"
+  },
+  {
+    "name": "Multi-Receiver-Transmitter-ESP32",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/Multi-Receiver-Transmitter-ESP32",
+    "language": "C++",
+    "stargazers_count": 1,
+    "updated_at": "2025-11-27T11:03:34Z"
+  },
+  {
+    "name": "ai_smart_iot",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/ai_smart_iot",
+    "language": "Python",
+    "stargazers_count": 0,
+    "updated_at": "2025-08-27T12:20:39Z"
+  },
+  {
+    "name": "AI-Enengey-Monitering-System",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/AI-Enengey-Monitering-System",
+    "language": "Python",
+    "stargazers_count": 0,
+    "updated_at": "2025-08-27T12:01:15Z"
+  },
+  {
+    "name": "Eccomerce-gaming-website",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/Eccomerce-gaming-website",
+    "language": "Python",
+    "stargazers_count": 0,
+    "updated_at": "2025-08-24T12:59:07Z"
+  },
+  {
+    "name": "LocalRepo",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/LocalRepo",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "updated_at": "2025-04-01T03:12:06Z"
+  },
+  {
+    "name": "Morphex-Robot-Project-",
+    "description": "",
+    "html_url": "https://github.com/VEB4697/Morphex-Robot-Project-",
+    "language": null,
+    "stargazers_count": 0,
+    "updated_at": "2025-03-10T11:02:12Z"
+  },
+  {
+    "name": "airport-performance-analysis-",
+    "description": "Airline Data Analysis. The airline analysis dashboard provides a comprehensive overview of flight punctuality and potential disruptions. Users can access historical data, enabling them to identify patterns and trends in flight delays.",
+    "html_url": "https://github.com/VEB4697/airport-performance-analysis-",
+    "language": null,
+    "stargazers_count": 0,
+    "updated_at": "2024-11-06T04:53:46Z"
+  }
+]

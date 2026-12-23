@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Vaibhav Bhusare — AI &amp; Robotics Engineer</title>
-<meta name="description" content="Vaibhav Eknath Bhusare — AI &amp; Robotics Engineer and Embedded Systems Developer. Diploma in AI &amp; ML. Builder of autonomous ROVs, hexapods, agrobots and drones."/>
+<meta name="description" content="Vaibhav Eknath Bhusare — AI &amp; Robotics Engineer and Embedded Systems Developer, studying at COEP Technological University after DSY admission."/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313111d'/%3E%3Cpath d='M6 16h6l3-8 3 16 3-8h5' stroke='%238b5cf6' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -226,6 +226,33 @@
     display:inline-flex;align-items:center;gap:6px;margin-top:auto;
   }
   .project-link:hover{color:var(--cyan);}
+  .repo-feed{margin-top:54px;}
+  .repo-feed h3{font-size:21px;margin-bottom:8px;}
+  .repo-feed-intro,.repo-feed-status{color:var(--text-muted);font-size:14px;margin-bottom:20px;}
+  .repo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .repo-card{background:var(--surface);border:1px solid var(--border);padding:20px;display:flex;flex-direction:column;gap:12px;min-height:180px;transition:.2s;}
+  .repo-card:hover{border-color:var(--violet);transform:translateY(-3px);}
+  .repo-card h4{font-family:var(--font-mono);font-size:14px;color:var(--cyan);overflow-wrap:anywhere;}
+  .repo-card p{color:var(--text-muted);font-size:13px;}
+  .repo-meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto;font-family:var(--font-mono);font-size:11px;color:var(--text-dim);}
+  .repo-card .project-link{margin-top:0;}
+  @media (max-width:900px){.repo-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:520px){.repo-grid{grid-template-columns:1fr;}}
+
+  /* ---------- ACADEMIC QUEST LOG ---------- */
+  .quest-panel{background:linear-gradient(130deg,rgba(139,92,246,.12),rgba(34,211,238,.04));border:1px solid var(--border);padding:24px;margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;}
+  .quest-panel strong{font-family:var(--font-mono);font-size:14px;color:var(--cyan);}
+  .quest-panel p{color:var(--text-muted);font-size:14px;margin-top:5px;}
+  .quest-badge{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--violet-glow);border:1px solid var(--violet);padding:8px 12px;}
+  .semester-table-wrap{overflow-x:auto;border:1px solid var(--border);}
+  .semester-table{width:100%;border-collapse:collapse;min-width:620px;text-align:left;}
+  .semester-table th,.semester-table td{padding:16px 18px;border-bottom:1px solid var(--border-soft);}
+  .semester-table th{font-family:var(--font-mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--text-dim);background:var(--surface);}
+  .semester-table td{font-size:14px;color:var(--text-muted);}
+  .semester-table td:first-child{font-family:var(--font-mono);color:var(--text);}
+  .semester-table tr:last-child td{border-bottom:0;}
+  .semester-status{font-family:var(--font-mono);font-size:11px;color:var(--copper);}
+  .semester-status.current{color:var(--status);}
 
   @media (max-width:900px){.project-grid{grid-template-columns:1fr;}}
 
@@ -302,6 +329,7 @@
       <a href="#about">About</a>
       <a href="#stack">Stack</a>
       <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -315,7 +343,7 @@
   <!-- HERO -->
   <section class="hero wrap" style="border-bottom:1px solid var(--border-soft);padding-bottom:100px;">
     <div>
-      <div class="eyebrow">Diploma in AI &amp; ML · MSBTE 92%</div>
+      <div class="eyebrow">AI &amp; ML Diploma · 93% · COEP Technological University</div>
       <h1>Building machines that <span class="accent">sense, move &amp; decide</span> on their own.</h1>
       <p class="lead">I'm Vaibhav Bhusare — an AI &amp; Robotics Engineer and Embedded Systems Developer from Nashik, India. I design and build autonomous hardware: ROVs, hexapods, agricultural robots and drones, from PCB to perception.</p>
       <div class="cta-row">
@@ -346,7 +374,7 @@
       <div>
         <div class="eyebrow">About</div>
         <h2 style="font-size:30px;margin-bottom:22px;">Hardware first. AI where it earns its place.</h2>
-        <p>I'm currently in my third year of a <strong>Diploma in Artificial Intelligence &amp; Machine Learning</strong> at K.K. Wagh Polytechnic (MSBTE), holding a <strong>92% academic score</strong>. My work sits at the intersection of mechanical design, embedded electronics and applied AI.</p>
+        <p>I completed a <strong>Diploma in Artificial Intelligence &amp; Machine Learning</strong> at K.K. Wagh Polytechnic (MSBTE) with <strong>93%</strong> and am now studying at <strong>COEP Technological University</strong> after direct second-year (DSY) admission. My work sits at the intersection of mechanical design, embedded electronics and applied AI.</p>
         <p>I take projects through the full build cycle — modelling in <strong>Fusion 360</strong> and <strong>OnShape</strong>, validating in <strong>Ansys</strong>, laying out PCBs, writing firmware for microcontrollers, and integrating computer vision or sensor-fusion models, often running on <strong>ROS 2</strong>.</p>
         <p>I've independently designed and built <strong>5+ robotics and AI projects</strong> and completed a <strong>3-month engineering internship</strong> at Proworld Technology Pvt. Ltd., working across AI/ML tooling, embedded systems and product development workflows.</p>
       </div>
@@ -453,6 +481,38 @@
       </div>
 
     </div>
+    <div class="repo-feed">
+      <h3>Latest repositories <span class="project-tag">// LIVE FROM GITHUB</span></h3>
+      <p class="repo-feed-intro">New public projects appear here after the weekly repository sync.</p>
+      <p class="repo-feed-status" id="repoFeedStatus" role="status" aria-live="polite">Loading repository feed…</p>
+      <div class="repo-grid" id="repoGrid"></div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="wrap reveal">
+    <div class="eyebrow">Academic quest log</div>
+    <h2 style="font-size:30px;margin-bottom:24px;">The next level: COEP</h2>
+    <div class="quest-panel">
+      <div>
+        <strong>COEP Technological University · DSY admission</strong>
+        <p>Semester scores and achievements are shown only when confirmed; future milestones are waiting to be unlocked.</p>
+      </div>
+      <span class="quest-badge">Quest active</span>
+    </div>
+    <div class="semester-table-wrap">
+      <table class="semester-table">
+        <thead><tr><th>Semester</th><th>Achievement</th><th>Score</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Semester 3</td><td>COEP DSY admission</td><td>8.52</td><td><span class="semester-status current">Score recorded</span></td></tr>
+          <tr><td>Semester 4</td><td>Achievement pending</td><td>Awaiting result</td><td><span class="semester-status">Locked</span></td></tr>
+          <tr><td>Semester 5</td><td>Achievement pending</td><td>Awaiting result</td><td><span class="semester-status">Locked</span></td></tr>
+          <tr><td>Semester 6</td><td>Achievement pending</td><td>Awaiting result</td><td><span class="semester-status">Locked</span></td></tr>
+          <tr><td>Semester 7</td><td>Achievement pending</td><td>Awaiting result</td><td><span class="semester-status">Locked</span></td></tr>
+          <tr><td>Semester 8</td><td>Achievement pending</td><td>Awaiting result</td><td><span class="semester-status">Locked</span></td></tr>
+        </tbody>
+      </table>
+    </div>
   </section>
 
   <!-- EXPERIENCE -->
@@ -482,7 +542,7 @@
     <div class="eyebrow">By the Numbers</div>
     <h2 style="font-size:30px;margin-bottom:36px;">Track record</h2>
     <div class="stat-row">
-      <div class="stat"><div class="num">92%</div><div class="label">MSBTE Diploma Score</div></div>
+      <div class="stat"><div class="num">93%</div><div class="label">MSBTE Diploma Score</div></div>
       <div class="stat"><div class="num">88%</div><div class="label">SSC Score, 2023</div></div>
       <div class="stat"><div class="num">5+</div><div class="label">Robotics &amp; AI Projects Built</div></div>
       <div class="stat"><div class="num">3mo</div><div class="label">Engineering Internship</div></div>
@@ -523,6 +583,62 @@
 
   // footer year
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Render repository data as text because descriptions and names come from GitHub.
+  const repoGrid = document.getElementById('repoGrid');
+  const repoFeedStatus = document.getElementById('repoFeedStatus');
+  const featuredRepoNames = new Set([
+    'underwater-rov', 'ai-agrobot', 'hexapod-mineral-tester',
+    'home-automation-bot', 'rc-glider-drop-drone'
+  ]);
+  fetch('repositories.json')
+    .then(response => {
+      if (!response.ok) throw new Error('Repository feed is unavailable');
+      return response.json();
+    })
+    .then(repositories => {
+      if (!Array.isArray(repositories)) throw new Error('Repository feed has an invalid format');
+      const recent = repositories
+        .filter(repo => repo && typeof repo.name === 'string' && !featuredRepoNames.has(repo.name.toLowerCase()))
+        .slice(0, 6);
+      if (!recent.length) {
+        repoFeedStatus.textContent = 'No additional public repositories yet. New projects will appear after the next sync.';
+        return;
+      }
+      recent.forEach(repo => {
+        if (typeof repo.html_url !== 'string' || !/^https:\/\/github\.com\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+\/?$/.test(repo.html_url)) return;
+        const card = document.createElement('article');
+        card.className = 'repo-card';
+        const title = document.createElement('h4');
+        title.textContent = repo.name;
+        const description = document.createElement('p');
+        description.textContent = typeof repo.description === 'string' && repo.description ? repo.description : 'A project repository by Vaibhav.';
+        const meta = document.createElement('div');
+        meta.className = 'repo-meta';
+        if (typeof repo.language === 'string' && repo.language) {
+          const language = document.createElement('span');
+          language.textContent = repo.language;
+          meta.appendChild(language);
+        }
+        if (Number.isInteger(repo.stargazers_count)) {
+          const stars = document.createElement('span');
+          stars.textContent = '★ ' + repo.stargazers_count;
+          meta.appendChild(stars);
+        }
+        const link = document.createElement('a');
+        link.className = 'project-link';
+        link.href = repo.html_url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'Explore repository →';
+        card.append(title, description, meta, link);
+        repoGrid.appendChild(card);
+      });
+      repoFeedStatus.hidden = true;
+    })
+    .catch(() => {
+      repoFeedStatus.textContent = 'Repository feed is temporarily unavailable; featured builds are still listed above.';
+    });
 
   // scroll reveal
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
